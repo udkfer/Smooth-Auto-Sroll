@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Scroller Preferences</title>
+  <style>
+    body { padding: 20px; font-family: sans-serif; }
+    label { display: block; margin-bottom: 10px; font-weight: bold; }
+    input { margin-top: 5px; padding: 5px; width: 100px; }
+  </style>
+</head>
+<body>
+  <h2>Scroll Settings</h2>
+  <label>
+    Scroll Speed (Pixels per Second):
+    <input type="number" id="speed" min="1" max="500" value="20">
+  </label>
+  <button id="save">Save Speed</button>
+  <span id="status" style="color: green; display: none;">Saved!</span>
+  
+  <script src="options.js"></script>
+</body>
+</html>
